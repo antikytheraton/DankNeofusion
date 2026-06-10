@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <g transform="translate(0, 0)">
+  <!-- Base background -->
+  <rect width="240" height="240" fill="#070f1c"/>
+  <!-- Main card -->
+  <rect x="8" y="8" width="224" height="224" rx="8" fill="#0c1828"/>
+  <!-- Title bar -->
+  <rect x="16" y="16" width="208" height="36" rx="6" fill="#142236"/>
+  <text x="28" y="34" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#e0d9c7">Neofusion</text>
+  <text x="28" y="46" font-family="system-ui, sans-serif" font-size="8" fill="#4a8ab8">lava red · ice blue · dark</text>
+  <!-- Surface card -->
+  <rect x="16" y="60" width="208" height="72" rx="6" fill="#1a2a40"/>
+  <text x="28" y="80" font-family="system-ui, sans-serif" font-size="11" fill="#e0d9c7">Surface Text</text>
+  <text x="28" y="96" font-family="system-ui, sans-serif" font-size="10" fill="#1e3a52">Outline color</text>
+  <!-- Primary button (lava) -->
+  <rect x="28" y="106" width="72" height="18" rx="9" fill="#c94f30"/>
+  <text x="64" y="118" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" fill="#e0d9c7">Primary</text>
+  <!-- Secondary chip (ice) -->
+  <rect x="108" y="106" width="56" height="18" rx="4" fill="#4a8ab8"/>
+  <text x="136" y="118" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" fill="#070f1c">Secondary</text>
+  <!-- Background nested card -->
+  <rect x="16" y="140" width="100" height="52" rx="6" fill="#142236"/>
+  <rect x="24" y="148" width="84" height="36" rx="4" fill="#070f1c"/>
+  <text x="66" y="170" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" fill="#a8b8c8">Background</text>
+  <!-- Color dots card -->
+  <rect x="124" y="140" width="100" height="52" rx="6" fill="#142236"/>
+  <circle cx="148" cy="166" r="9" fill="#c94f30"/>
+  <circle cx="172" cy="166" r="9" fill="#7a2510"/>
+  <circle cx="196" cy="166" r="9" fill="#4a8ab8"/>
+  <!-- Toggle row -->
+  <rect x="16" y="200" width="130" height="16" rx="8" fill="#0e1c2e" stroke="#1e3a52" stroke-width="1"/>
+  <rect x="16" y="200" width="66" height="16" rx="8" fill="#c94f30"/>
+  <circle cx="105" cy="208" r="6" fill="#e0d9c7"/>
+  <!-- Error/warning dots -->
+  <circle cx="168" cy="208" r="5" fill="#b03820"/>
+  <circle cx="184" cy="208" r="5" fill="#c94f30"/>
+  <circle cx="200" cy="208" r="5" fill="#4a8ab8"/>
+  <circle cx="216" cy="208" r="5" fill="#a8b8c8"/>
+</g>
+</svg>
