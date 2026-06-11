@@ -1,4 +1,9 @@
 {
+  "id": "neofusion",
+  "name": "neofusion",
+  "version": "1.0.0",
+  "author": "antikytheraton",
+  "description": "Theme inspired by the https://github.com/diegoulloao/neofusion.nvim",
   "dark": {
     "name": "Neofusion Dark",
     "primary": "#c94f30",
